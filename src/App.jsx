@@ -13,6 +13,7 @@ import Reports from './pages/Reports';
 import AuditTrail from './pages/AuditTrail';
 import HowItWorks from './pages/HowItWorks';
 import Simulator from './pages/Simulator';
+import BlogArticle, { BlogIndex } from './pages/EditorialBlog';
 
 export default function App() {
   return (
@@ -51,6 +52,9 @@ export default function App() {
           <Route path="/Showcase.asp" element={<Navigate to="/overview" replace />} />
           <Route path="/About.asp" element={<Navigate to="/how-it-works" replace />} />
           <Route path="/Contact.asp" element={<Navigate to="/overview" replace />} />
+
+          <Route path="/blog" element={<BlogIndex />} />
+          <Route path="/blog/ai-functional-health-checks" element={<BlogArticle />} />
 
           {/* Catch-all redirects back to secure landing overview */}
           <Route path="*" element={<Navigate to="/overview" replace />} />
